@@ -1,0 +1,1242 @@
+{
+  "schema": 2,
+  "updated": "2026-12-26",
+  "builds": {
+    "0x6b2efa40": {
+      "build_id": "27680431",
+      "runtime_verified": true,
+      "build": "27680431",
+      "pe_timestamp": "0x6B2EFA40",
+      "metadata_version": 39,
+      "ops_format": "list of [op, imm] where op in add/sub/xor/rol/ror; rol/ror use 32/64-bit width per field",
+      "statics": {
+        "LocalPlayer": {
+          "cell_rva": "0x9073788",
+          "static_offset": "0x30",
+          "decrypt": [
+            [
+              "xor",
+              "0xA8B4EC94089DC5A7"
+            ],
+            [
+              "add",
+              "0xAB04DFD01A5A1A0E"
+            ],
+            [
+              "rol",
+              9
+            ],
+            [
+              "add",
+              "0x5CBF8BFA848F6BEF"
+            ],
+            [
+              "rol",
+              55
+            ]
+          ],
+          "result": "BasePlayer"
+        },
+        "clientEntities": {
+          "cell_rva": "0x90889B8",
+          "static_offset": "0x48",
+          "decrypt": [
+            [
+              "rol",
+              31
+            ],
+            [
+              "add",
+              "0x0F6B9BD823AC2D40B"
+            ],
+            [
+              "rol",
+              12
+            ],
+            [
+              "xor",
+              "0xA8F4B94B05DB9BAA"
+            ]
+          ],
+          "result": "EntityRealm holder"
+        },
+        "MainCamera": {
+          "cell_rva": "0x90B75F0",
+          "static_offset": "0x38",
+          "result": "Camera managed object"
+        },
+        "BasePlayer_typeinfo": {
+          "cell_rva": "0x9073770"
+        },
+        "BaseNetworkable_typeinfo": {
+          "cell_rva": "0x90889C8"
+        }
+      },
+      "EntityRealm": {
+        "entity_list": {
+          "offset": "0x18",
+          "decrypt": [
+            [
+              "sub",
+              "0x71FF7848852C1CB8"
+            ],
+            [
+              "xor",
+              "0xB8EE2CA2B91899A3"
+            ],
+            [
+              "add",
+              "0x66A4070AF853CB43"
+            ],
+            [
+              "xor",
+              "0x52EE6856CA2CD1E7"
+            ],
+            [
+              "rol",
+              16
+            ]
+          ]
+        },
+        "dict_layout": {
+          "list_values": "0x18",
+          "list_aux": "0x10",
+          "objC": "0x20"
+        },
+        "list_layout": {
+          "items": "0x10",
+          "size": "0x18"
+        },
+        "array_layout": {
+          "length": "0x18",
+          "first": "0x20"
+        }
+      },
+      "BasePlayer": {
+        "klass_name": "BasePlayer",
+        "class_runtime_name": "BasePlayer",
+        "parent": "BaseCombatEntity",
+        "instance_size": "0x8E0",
+        "fields": {
+          "310": {
+            "name": "inventory",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "add",
+                "0xA09161685B57EDA2"
+              ],
+              [
+                "xor",
+                "0xF79C65366F4F99EB"
+              ],
+              [
+                "add",
+                "0x9501B30976192E21"
+              ]
+            ]
+          },
+          "348": {
+            "name": "input",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0x96CFD1B834603E25"
+              ],
+              [
+                "add",
+                "0x251A002EE85861F9"
+              ],
+              [
+                "xor",
+                "0x965F2C02B949DFE7"
+              ],
+              [
+                "add",
+                "0xC68A757E91568DCD"
+              ]
+            ]
+          },
+          "380": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                43
+              ],
+              [
+                "xor",
+                "0x47229BBF8BBF9C41"
+              ],
+              [
+                "add",
+                "0x23AB0DD6B549499F"
+              ]
+            ]
+          },
+          "438": {
+            "name": "playerFlags",
+            "bits": 32,
+            "kind": "int",
+            "decrypt": [
+              [
+                "xor",
+                "0x821FABA8"
+              ],
+              [
+                "add",
+                "0xFD4845DE"
+              ],
+              [
+                "rol",
+                20
+              ],
+              [
+                "add",
+                "0x61940669"
+              ]
+            ]
+          },
+          "458": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                51
+              ],
+              [
+                "add",
+                "0xFE1357E1E6BAFA5B"
+              ],
+              [
+                "rol",
+                49
+              ],
+              [
+                "add",
+                "0xBC0DD5757C8D1801"
+              ]
+            ]
+          },
+          "488": {
+            "bits": 32,
+            "kind": "float",
+            "decrypt": [
+              [
+                "rol",
+                19
+              ],
+              [
+                "xor",
+                "0xD5F030BD"
+              ],
+              [
+                "add",
+                "0x67540DC6"
+              ],
+              [
+                "xor",
+                "0x542A730F"
+              ]
+            ]
+          },
+          "530": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0x2B60D355BA41B3FA"
+              ],
+              [
+                "rol",
+                56
+              ],
+              [
+                "add",
+                "0xF36173FD0790201E"
+              ],
+              [
+                "rol",
+                17
+              ],
+              [
+                "xor",
+                "0x40CCEF2FAAE476E3"
+              ]
+            ]
+          },
+          "658": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                17
+              ],
+              [
+                "xor",
+                "0xFF7AF7094BF15F76"
+              ],
+              [
+                "rol",
+                9
+              ]
+            ]
+          },
+          "690": {
+            "name": "modelState",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0x9BEC2CF872B3D419"
+              ],
+              [
+                "rol",
+                43
+              ],
+              [
+                "add",
+                "0xDAD50EF0690C18B"
+              ],
+              [
+                "xor",
+                "0x3E2AFB097D48123D"
+              ],
+              [
+                "add",
+                "0x7B2E89ED5DADD10A"
+              ]
+            ]
+          },
+          "700": {
+            "bits": 32,
+            "kind": "float",
+            "decrypt": [
+              [
+                "xor",
+                "0x9E3D2483"
+              ],
+              [
+                "rol",
+                22
+              ],
+              [
+                "xor",
+                "0x9A668D6F"
+              ],
+              [
+                "add",
+                "0xA91B3B01"
+              ],
+              [
+                "xor",
+                "0x3FAA73EC"
+              ]
+            ]
+          },
+          "718": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                26
+              ],
+              [
+                "xor",
+                "0x21304900DA50BB10"
+              ],
+              [
+                "add",
+                "0x3C97102BDA9CB117"
+              ]
+            ]
+          },
+          "800": {
+            "name": "UserIDString",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0x10F4909EDB2D47BC"
+              ],
+              [
+                "add",
+                "0xFF8DC6C057ED19DF"
+              ],
+              [
+                "xor",
+                "0x620CD836DD4F5ED2"
+              ]
+            ]
+          },
+          "810": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0x36C214ECF0F55FFB"
+              ],
+              [
+                "rol",
+                57
+              ],
+              [
+                "xor",
+                "0xC435009AF5D445BD"
+              ],
+              [
+                "add",
+                "0xB818C6C4B230F3F4"
+              ],
+              [
+                "rol",
+                53
+              ]
+            ]
+          },
+          "850": {
+            "name": "clActiveItem",
+            "bits": 64,
+            "kind": "int64",
+            "decrypt": [
+              [
+                "add",
+                "0x71D1F75D020CEC6B"
+              ],
+              [
+                "xor",
+                "0xB81660994A82EC13"
+              ],
+              [
+                "rol",
+                57
+              ],
+              [
+                "xor",
+                "0x397660A5B27DD803"
+              ]
+            ]
+          },
+          "878": {
+            "name": "eyes",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                56
+              ],
+              [
+                "add",
+                "0xFA9968CB82B1C88B"
+              ],
+              [
+                "rol",
+                34
+              ]
+            ]
+          },
+          "3A8": {
+            "name": "_displayName",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "add",
+                "0x53736535563D425A"
+              ],
+              [
+                "xor",
+                "0x4DD2524AFCF174F8"
+              ],
+              [
+                "rol",
+                58
+              ]
+            ]
+          },
+          "4A0": {
+            "name": "playerModel",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "xor",
+                "0xB9E1C056A4AD55FC"
+              ],
+              [
+                "rol",
+                45
+              ],
+              [
+                "add",
+                "0x0927044F277385E3"
+              ],
+              [
+                "rol",
+                59
+              ]
+            ]
+          },
+          "4D8": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                42
+              ],
+              [
+                "add",
+                "0xC14E86A51F6E76C3"
+              ],
+              [
+                "rol",
+                57
+              ],
+              [
+                "add",
+                "0x5263051B87CE9D9F"
+              ],
+              [
+                "xor",
+                "0x5CAC7B4FB450DCD2"
+              ]
+            ]
+          }
+        }
+      },
+      "BaseCombatEntity": {
+        "fields": {
+          "2A4": {
+            "name": "maxHealth",
+            "bits": 32,
+            "kind": "float",
+            "decrypt": [
+              [
+                "xor",
+                "0xA97A33BC"
+              ],
+              [
+                "add",
+                "0x14F13D3C"
+              ],
+              [
+                "rol",
+                18
+              ],
+              [
+                "xor",
+                "0xEA31E871"
+              ]
+            ]
+          },
+          "2A8": {
+            "name": "_health",
+            "bits": 32,
+            "kind": "float",
+            "decrypt": [
+              [
+                "add",
+                "0x326A7EF2"
+              ],
+              [
+                "rol",
+                29
+              ],
+              [
+                "add",
+                "0x09D6D2E2"
+              ],
+              [
+                "xor",
+                "0x1A7E6FC4"
+              ],
+              [
+                "add",
+                "0xCF4DE467"
+              ]
+            ]
+          },
+          "2AC": {
+            "name": "lifestate",
+            "bits": 32,
+            "kind": "int",
+            "decrypt": [
+              [
+                "add",
+                "0x29DA97F2"
+              ],
+              [
+                "rol",
+                22
+              ],
+              [
+                "add",
+                "0x728D230B"
+              ],
+              [
+                "rol",
+                2
+              ],
+              [
+                "xor",
+                "0x2FA39EDB"
+              ]
+            ]
+          }
+        }
+      },
+      "PlayerInput": {
+        "type_def_index": 3781,
+        "fields": {
+          "34": {
+            "name": "bodyAngles",
+            "bits": 32,
+            "count": 3,
+            "kind": "float3",
+            "decrypt": [
+              [
+                "add",
+                "0x3B310418"
+              ],
+              [
+                "xor",
+                "0x048C9377"
+              ],
+              [
+                "rol",
+                12
+              ]
+            ],
+            "encrypt": [
+              [
+                "ror",
+                12
+              ],
+              [
+                "xor",
+                "0x048C9377"
+              ],
+              [
+                "sub",
+                "0x3B310418"
+              ]
+            ]
+          },
+          "74": {
+            "bits": 32,
+            "count": 3,
+            "kind": "float3",
+            "decrypt": [
+              [
+                "xor",
+                "0x8A941444"
+              ],
+              [
+                "rol",
+                15
+              ],
+              [
+                "xor",
+                "0x8BCE63ED"
+              ],
+              [
+                "add",
+                "0xE0924B4E"
+              ],
+              [
+                "rol",
+                1
+              ]
+            ]
+          },
+          "88": {
+            "bits": 32,
+            "count": 3,
+            "kind": "float3",
+            "decrypt": [
+              [
+                "add",
+                "0x45351BC2"
+              ],
+              [
+                "xor",
+                "0x90C1A693"
+              ],
+              [
+                "add",
+                "0x4F3FC185"
+              ],
+              [
+                "rol",
+                24
+              ]
+            ]
+          },
+          "94": {
+            "bits": 32,
+            "count": 4,
+            "kind": "quat",
+            "decrypt": [
+              [
+                "xor",
+                "0xCA90957B"
+              ],
+              [
+                "rol",
+                5
+              ],
+              [
+                "xor",
+                "0xB72B2E12"
+              ]
+            ]
+          },
+          "A8": {
+            "bits": 32,
+            "count": 4,
+            "kind": "quat",
+            "decrypt": [
+              [
+                "xor",
+                "0x70CA1ABA"
+              ],
+              [
+                "rol",
+                13
+              ],
+              [
+                "add",
+                "0xE0062945"
+              ]
+            ]
+          },
+          "C8": {
+            "name": "state",
+            "bits": 64,
+            "kind": "pointer"
+          }
+        }
+      },
+      "PlayerModel": {
+        "type_def_index": 7651,
+        "fields": {
+          "210": {
+            "name": "rightEye",
+            "offset": "0x210"
+          },
+          "250": {
+            "name": "SpineBones",
+            "offset": "0x250"
+          },
+          "278": {
+            "name": "leftFootBone"
+          },
+          "280": {
+            "name": "rightFootBone"
+          },
+          "288": {
+            "name": "leftHandPropBone"
+          },
+          "290": {
+            "name": "rightHandPropBone"
+          },
+          "360": {
+            "name": "leftUlnaTwistBone"
+          },
+          "378": {
+            "name": "rightUlnaTwistBone"
+          },
+          "448": {
+            "name": "legsAnimator"
+          },
+          "62C": {
+            "name": "position",
+            "bits": 32,
+            "count": 3,
+            "kind": "float3",
+            "decrypt": [
+              [
+                "rol",
+                6
+              ],
+              [
+                "add",
+                "0x487F328B"
+              ],
+              [
+                "xor",
+                "0x2D5A1756"
+              ],
+              [
+                "add",
+                "0xC6807234"
+              ],
+              [
+                "rol",
+                6
+              ]
+            ],
+            "encrypt": [
+              [
+                "ror",
+                6
+              ],
+              [
+                "sub",
+                "0xC6807234"
+              ],
+              [
+                "xor",
+                "0x2D5A1756"
+              ],
+              [
+                "sub",
+                "0x487F328B"
+              ],
+              [
+                "ror",
+                6
+              ]
+            ]
+          },
+          "1D8": {
+            "name": "headBone",
+            "offset": "0x1D8"
+          },
+          "1F8": {
+            "name": "leftEye",
+            "offset": "0x1F8"
+          },
+          "2B0": {
+            "name": "leftClavicleBone"
+          },
+          "3B8": {
+            "name": "TwistBones"
+          }
+        }
+      },
+      "Model": {
+        "fields": {
+          "38": "rootBone",
+          "40": "headBone",
+          "48": "eyeBone",
+          "50": "animator",
+          "58": "skeleton",
+          "60": "boneTransforms",
+          "70": "boneNames"
+        }
+      },
+      "PlayerEyes": {
+        "runtime_klass": "0x2DFB101CAD0",
+        "type_def_index": 7482,
+        "fields": {
+          "44": {
+            "name": "bodyRotation",
+            "kind": "quat_plain"
+          },
+          "70": {
+            "name": "viewOffset",
+            "kind": "float3_plain"
+          }
+        }
+      },
+      "ModelState": {
+        "runtime_klass": "0x2DFB1338370",
+        "type_def_index": 7912,
+        "fields": {
+          "10": {
+            "name": "lookDir",
+            "kind": "float3_plain"
+          }
+        }
+      },
+      "PlayerInventory": {
+        "type_def_index": 2456,
+        "fields": {
+          "30": {
+            "name": "containerBelt",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                29
+              ],
+              [
+                "add",
+                "0xA151EEF00AE5E45D"
+              ],
+              [
+                "rol",
+                51
+              ],
+              [
+                "add",
+                "0x0FB2DAE49B0FCF96"
+              ]
+            ]
+          },
+          "38": {
+            "name": "containerMain",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "add",
+                "0x5460B9C8E22A651C"
+              ],
+              [
+                "rol",
+                41
+              ],
+              [
+                "add",
+                "0xD22E3C3CB1182775"
+              ],
+              [
+                "rol",
+                28
+              ]
+            ]
+          },
+          "58": {
+            "name": "containerWear",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                31
+              ],
+              [
+                "xor",
+                "0x9F75BDF512002A0D"
+              ],
+              [
+                "add",
+                "0x40547EAC15BE579C"
+              ],
+              [
+                "rol",
+                12
+              ]
+            ]
+          }
+        }
+      },
+      "ItemContainer": {
+        "type_def_index": 6734,
+        "instance_size": "0x90",
+        "fields": {
+          "40": {
+            "name": "playerOwner",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                8
+              ],
+              [
+                "xor",
+                "0xEC603DEAFA526D9F"
+              ],
+              [
+                "rol",
+                60
+              ],
+              [
+                "add",
+                "0x437BBA54AE38B290"
+              ]
+            ]
+          },
+          "48": {
+            "name": "flags",
+            "bits": 32,
+            "kind": "uint32"
+          },
+          "70": {
+            "name": "itemList",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "add",
+                "0x1FCB9B02CA533678"
+              ],
+              [
+                "rol",
+                8
+              ],
+              [
+                "add",
+                "0xC3D6B304213DB145"
+              ]
+            ]
+          },
+          "78": {
+            "kind": "access_counter"
+          },
+          "80": {
+            "name": "containerUid",
+            "bits": 64,
+            "kind": "opaque"
+          }
+        }
+      },
+      "Item": {
+        "type_def_index": 3151,
+        "instance_size": "0xF8",
+        "fields": {
+          "18": {
+            "name": "heldEntity",
+            "kind": "pointer"
+          },
+          "20": {
+            "name": "amount?",
+            "kind": "int64"
+          },
+          "38": {
+            "name": "uid",
+            "bits": 64,
+            "kind": "int64",
+            "decrypt": [
+              [
+                "rol",
+                40
+              ],
+              [
+                "xor",
+                "0x03D735D440C0E781"
+              ],
+              [
+                "add",
+                "0xA139E733BDE1B501"
+              ],
+              [
+                "rol",
+                22
+              ]
+            ]
+          },
+          "44": {
+            "name": "amount?",
+            "kind": "int32"
+          },
+          "58": {
+            "kind": "List_ptr"
+          },
+          "68": {
+            "name": "parentContainer",
+            "kind": "pointer"
+          },
+          "80": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                60
+              ],
+              [
+                "xor",
+                "0xD61924BD4C687BEA"
+              ],
+              [
+                "add",
+                "0x56DD81D0E97F272A"
+              ],
+              [
+                "rol",
+                60
+              ],
+              [
+                "xor",
+                "0xA0FAF5C2364DF81A"
+              ]
+            ]
+          },
+          "E0": {
+            "name": "info",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                47
+              ],
+              [
+                "xor",
+                "0xB363569D620FABDC"
+              ],
+              [
+                "sub",
+                "0x2977D3F0B75EB20E"
+              ],
+              [
+                "xor",
+                "0x4A5B01F48402E0F7"
+              ]
+            ]
+          },
+          "A0": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                59
+              ],
+              [
+                "add",
+                "0x442A5469DA4D4B15"
+              ],
+              [
+                "xor",
+                "0x8E048DEB710FC621"
+              ],
+              [
+                "rol",
+                5
+              ],
+              [
+                "add",
+                "0x0C3986AC7B195C4D"
+              ]
+            ]
+          },
+          "B8": {
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "rol",
+                45
+              ],
+              [
+                "xor",
+                "0x9B846A87866F1DC8"
+              ],
+              [
+                "rol",
+                40
+              ],
+              [
+                "add",
+                "0x769D3B43EAF92BBC"
+              ]
+            ]
+          }
+        }
+      },
+      "ItemDefinition": {
+        "type_def_index": 1493,
+        "fields": {
+          "20": {
+            "name": "itemid",
+            "kind": "int32"
+          },
+          "38": {
+            "name": "shortname",
+            "kind": "string_ptr"
+          },
+          "40": {
+            "name": "era",
+            "kind": "value"
+          },
+          "C0": {
+            "name": "itemMods",
+            "kind": "array_ptr"
+          }
+        }
+      },
+      "HeldEntity": {
+        "type_def_index": 1429,
+        "instance_size": "0x2F0",
+        "fields": {
+          "224": {
+            "name": "hideViewmodel",
+            "kind": "bool"
+          },
+          "278": {
+            "name": "viewModel",
+            "bits": 64,
+            "kind": "handle",
+            "decrypt": [
+              [
+                "add",
+                "0x21471BE7D7C15CF5"
+              ],
+              [
+                "rol",
+                13
+              ],
+              [
+                "xor",
+                "0x60D4FE80C40CD796"
+              ],
+              [
+                "rol",
+                62
+              ]
+            ]
+          },
+          "1F8": {
+            "name": "worldModelAnimator"
+          }
+        }
+      },
+      "BaseProjectile": {
+        "type_def_index": 4098,
+        "instance_size": "0x4B8",
+        "fields": {
+          "394": {
+            "name": "projectileVelocityScale",
+            "kind": "float32"
+          },
+          "3F8": {
+            "name": "MuzzlePoint"
+          }
+        }
+      },
+      "ItemModProjectile": {
+        "type_def_index": 2946,
+        "fields": {
+          "40": {
+            "name": "projectileVelocity",
+            "kind": "float32"
+          }
+        }
+      },
+      "Il2Cpp": {
+        "class_name": "0x10",
+        "class_parent": "0x58",
+        "class_fields": "0x80",
+        "class_static_fields": "0xB8",
+        "class_instance_size": "0xF8",
+        "class_field_count": "0x124",
+        "array_length": "0x18",
+        "array_first": "0x20",
+        "list_items": "0x10",
+        "list_size": "0x18",
+        "string_length": "0x10",
+        "string_chars": "0x14"
+      }
+    }
+  },
+  "notes": "Data-only offsets repository. No binaries, no README. Offsets/chains extracted and live-verified against Rust build 27680431 (PE 0x6B2EFA40)."
+}
